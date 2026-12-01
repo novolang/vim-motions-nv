@@ -5,6 +5,15 @@ All notable changes to vim-motions-nv are recorded here. The format is
 package follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 with the pre-1.0 rule that a breaking change bumps the MINOR number.
 
+## 0.1.2 — 2026-12-02
+
+### Changed
+
+- `vimcheck` names `vimstep` alone, the module that reaches every other module
+  a program may use, where it named ten modules.  `novo pkg build` still checks
+  all fifteen modules.  The suite `step_mut_tests` drops two `use` lines that
+  nothing in it names.  No signature or answer changes.
+
 ## 0.1.1 — 2026-11-18
 
 This release makes a key cheap to step, gives a host the cursor a key was

@@ -3,9 +3,7 @@
 
 use std.test
 use std.list
-use std.str
 use keymodel
-use vimtext
 use vimmodal
 use vimkey
 use vimstep
